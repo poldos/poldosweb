@@ -1,7 +1,25 @@
 [
   {
     "source": "Reporterre",
-    "title": "« La sécheresse les a empêchés de pousser » : les sapins de Noël français, menacés par le chaos climatique",
+    "title": "Comment les habitants de Marseille ont repris le pouvoir face au mal-logement",
+    "link": "https://reporterre.net/Marseille-laboratoire-d-une-fronde-populaire-contre-le-mal-logement",
+    "date": "2026-11-29T07:00:00.000Z"
+  },
+  {
+    "source": "Reporterre",
+    "title": "« Servir la science en s'appuyant sur des plongeurs amateurs » : sur la piste des discrets hippocampes",
+    "link": "https://reporterre.net/J-en-ai-vu-un-ces-plongeurs-amateurs-pistent-les-discrets-hippocampes",
+    "date": "2026-11-29T07:00:00.000Z"
+  },
+  {
+    "source": "Les Jours",
+    "title": "Acabadabra !",
+    "link": "https://lesjours.fr/obsessions/alerte-secheresse-saison-7/ep13-ecole-police/?utm_source=rss-feed&utm_medium=RSS&utm_campaign=rss-feed",
+    "date": "Sat, 28 Nov 2026 17:59:00 GMT"
+  },
+  {
+    "source": "Reporterre",
+    "title": "« C'est pas récupérable » : le sapin de Noël français va-t-il disparaître ? ",
     "link": "https://reporterre.net/Le-sapin-de-Noel-francais-va-t-il-disparaitre",
     "date": "2026-11-28T08:46:08.000Z"
   },
@@ -100,23 +118,5 @@
     "title": "Derrière la réautorisation des passoires thermiques, un député RN qui fait fortune dans l'immobilier",
     "link": "https://reporterre.net/Derriere-la-reautorisation-des-passoires-thermiques-un-depute-RN-qui-fait-fortune-dans-l",
     "date": "2026-11-26T13:21:35.000Z"
-  },
-  {
-    "source": "Reporterre",
-    "title": "PFAS : poissons, lait infantile et crustacés sont particulièrement contaminés",
-    "link": "https://reporterre.net/PFAS-poissons-lait-infantile-et-crustaces-sont-particulierement-contamines",
-    "date": "2026-11-26T10:54:43.000Z"
-  },
-  {
-    "source": "Reporterre",
-    "title": "Tester les polluants dans l'eau de votre robinet, c'est possible. Voici comment",
-    "link": "https://reporterre.net/Vous-pouvez-maintenant-tester-les-polluants-dans-l-eau-de-votre-robinet",
-    "date": "2026-11-26T10:32:32.000Z"
-  },
-  {
-    "source": "Reporterre",
-    "title": "Cancers chez les enfants : une carte de France pour enquêter sur les causes des clusters",
-    "link": "https://reporterre.net/Cancers-chez-les-enfants-une-carte-de-France-pour-enqueter-sur-les-causes-des-clusters",
-    "date": "2026-11-26T10:01:58.000Z"
   }
 ]
