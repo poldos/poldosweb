@@ -1,6 +1,30 @@
 [
   {
     "source": "Les Jours",
+    "title": "Bolloré : un faf, une baffe",
+    "link": "https://lesjours.fr/obsessions/alerte-secheresse-saison-7/ep15-bollore-claque/?utm_source=rss-feed&utm_medium=RSS&utm_campaign=rss-feed",
+    "date": "Sat, 12 Dec 2026 17:59:00 GMT"
+  },
+  {
+    "source": "Reporterre",
+    "title": "S'émouvoir, c'est déjà résister",
+    "link": "https://reporterre.net/S-emouvoir-c-est-deja-resister",
+    "date": "2026-12-12T06:10:00.000Z"
+  },
+  {
+    "source": "Reporterre",
+    "title": "Cueillir des olives gratis et prendre soin d'une parcelle : une solution gagnant-gagnant",
+    "link": "https://reporterre.net/Cueillir-des-olives-gratis-et-prendre-soin-d-une-parcelle-une-solution-gagnant-gagnant",
+    "date": "2026-12-12T06:05:00.000Z"
+  },
+  {
+    "source": "Reporterre",
+    "title": "Cyclistes et piétons : pourquoi tant de tensions ?",
+    "link": "https://reporterre.net/Cyclistes-et-pietons-pourquoi-tant-de-tensions",
+    "date": "2026-12-12T06:00:00.000Z"
+  },
+  {
+    "source": "Les Jours",
     "title": "« GTA VI », le palais de Justice",
     "link": "https://lesjours.fr/obsessions/face-a-face-b-saison-5/ep15-justice-stewart-copeland/?utm_source=rss-feed&utm_medium=RSS&utm_campaign=rss-feed",
     "date": "Fri, 11 Dec 2026 17:59:00 GMT"
@@ -94,29 +118,5 @@
     "title": "Trois requêtes à ChatGPT consomment autant d'électricité que de recharger un smartphone",
     "link": "https://reporterre.net/Trois-requetes-a-ChatGPT-consomment-autant-d-electricite-que-de-recharger-un-smartphone",
     "date": "2026-12-10T12:49:05.000Z"
-  },
-  {
-    "source": "Reporterre",
-    "title": "“Phénoménal” : le coût des catastrophes naturelles atteint un record en France",
-    "link": "https://reporterre.net/Le-cout-des-catastrophes-naturelles-atteint-un-record-en-France",
-    "date": "2026-12-10T11:08:24.000Z"
-  },
-  {
-    "source": "Reporterre",
-    "title": "« Le nucléaire tue des milliards de poissons en silence : dénonçons-le ! »",
-    "link": "https://reporterre.net/L-industrie-nucleaire-detruit-des-milliers-de-poissons-en-silence-denoncons-le",
-    "date": "2026-12-10T09:31:43.000Z"
-  },
-  {
-    "source": "Reporterre",
-    "title": "Ralliement à LFI : « C'est peut-être à nous, Les Écologistes, de rendre Mélenchon plus fréquentable »",
-    "link": "https://reporterre.net/Ralliement-a-LFI-C-est-peut-etre-a-nous-Les-Ecologistes-de-rendre-Melenchon-plus",
-    "date": "2026-12-10T08:58:56.000Z"
-  },
-  {
-    "source": "Reporterre",
-    "title": "« C'est par la presse qu'on a découvert les taux de plomb » : des enfants contaminés, la préfecture lambine",
-    "link": "https://reporterre.net/C-est-par-la-presse-qu-on-a-decouvert-les-taux-de-plomb-des-enfants-contamines-la",
-    "date": "2026-12-10T06:10:00.000Z"
   }
 ]
